@@ -51,4 +51,4 @@ repository here, in any form.
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/ngeny) · ngenyabraham57@gmail.com
+[Portfolio](https://abrahamngeny.github.io) · [LinkedIn](https://www.linkedin.com/in/ngeny) · ngenyabraham57@gmail.com
